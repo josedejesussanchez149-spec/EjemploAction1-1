@@ -1,0 +1,7 @@
+name: hola a todos deste el grupo primero-1
+on: [push]
+jops:
+ saludar:
+ runs-on: ubuntu-latest
+ steps:
+ -name: muestra mensaje de saludar a todos los del grupo run:echo "hola a todos los alumnos"
